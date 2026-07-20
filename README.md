@@ -236,24 +236,24 @@ MindScribe is managed end-to-end using an **Agile Scrum** framework backed by a 
 
 ## 🗓️ Sprint Planning
 
-> All sprints are two-week cycles. QA Owner for all sprints: **Full-stack QA (Abir Hasan Arko)**  
+> QA Owner for all sprints: **Full-stack QA (Abir Hasan Arko)** | All sprints: ✅ **DONE**  
 > Full schedule in the **"Sprint Planning"** tab of [`Agile_Scrum_Project_MindScribe.xlsx`](Agile_Scrum_Project_MindScribe.xlsx)
 
 | Sprint | Story ID | Feature Title | Assigned To | Story Points | Start Date | End Date | Status |
 |---|---|---|---|---|---|---|---|
-| **Sprint 1** | MS-4 | User Registration and Sign Up | Back-end Developer | 3 | 2026-07-01 | 2026-07-14 | Planned |
-| **Sprint 1** | MS-5 | User Login & Session Management | Back-end Developer | 2 | 2026-07-01 | 2026-07-14 | Planned |
-| **Sprint 1** | MS-6 | My Profile Settings & Theme Toggle | Front-end Developer | 3 | 2026-07-01 | 2026-07-14 | Planned |
-| **Sprint 1** | MS-7 | Photocard Grid Discovery Feed Dashboard | Front-end Developer | 5 | 2026-07-01 | 2026-07-14 | Planned |
-| **Sprint 2** | MS-8 | Article Editor Workspace (Draft Mode) | Front-end Developer | 5 | 2026-07-15 | 2026-07-28 | Planned |
-| **Sprint 2** | MS-9 | Advanced Text Editor Block Engine | Front-end Developer | 5 | 2026-07-15 | 2026-07-28 | Planned |
-| **Sprint 2** | MS-10 | Media Uploads and Image Embeds | Back-end Developer | 5 | 2026-07-15 | 2026-07-28 | Planned |
-| **Sprint 3** | MS-11 | Author Profile Page View | Front-end Developer | 3 | 2026-07-29 | 2026-08-11 | Planned |
-| **Sprint 3** | MS-12 | Genre Tag Mapping | Back-end Developer | 3 | 2026-07-29 | 2026-08-11 | Planned |
-| **Sprint 3** | MS-13 | Dynamic Query Search & Genre Filtering | Back-end Developer | 5 | 2026-07-29 | 2026-08-11 | Planned |
-| **Sprint 3** | MS-14 | Premium Typography Reader Layout | Front-end Developer | 3 | 2026-07-29 | 2026-08-11 | Planned |
-| **Sprint 4** | MS-15 | Interactive Article Comments Engine | Back-end Developer | 3 | 2026-08-12 | 2026-08-25 | Planned |
-| **Sprint 4** | MS-16 | Star Metric Article Rating System | Back-end Developer | 2 | 2026-08-12 | 2026-08-25 | Planned |
+| **Sprint 1** | MS-4 | User Registration and Sign Up | Back-end Developer | 3 | 2026-06-27 | 2026-06-29 | ✅ Done |
+| **Sprint 1** | MS-5 | User Login & Session Management | Back-end Developer | 2 | 2026-06-27 | 2026-07-02 | ✅ Done |
+| **Sprint 1** | MS-6 | My Profile Settings & Theme Toggle | Front-end Developer | 3 | 2026-06-27 | 2026-06-29 | ✅ Done |
+| **Sprint 1** | MS-7 | Photocard Grid Discovery Feed Dashboard | Front-end Developer | 5 | 2026-06-27 | 2026-07-04 | ✅ Done |
+| **Sprint 2** | MS-8 | Article Editor Workspace (Draft Mode) | Front-end Developer | 5 | 2026-07-04 | 2026-07-04 | ✅ Done |
+| **Sprint 2** | MS-9 | Advanced Text Editor Block Engine | Front-end Developer | 5 | 2026-07-04 | 2026-07-04 | ✅ Done |
+| **Sprint 2** | MS-10 | Media Uploads and Image Embeds | Back-end Developer | 5 | 2026-07-04 | 2026-07-10 | ✅ Done |
+| **Sprint 3** | MS-11 | Author Profile Page View | Front-end Developer | 3 | 2026-07-11 | 2026-07-14 | ✅ Done |
+| **Sprint 3** | MS-12 | Genre Tag Mapping | Back-end Developer | 3 | 2026-07-11 | 2026-07-18 | ✅ Done |
+| **Sprint 3** | MS-13 | Dynamic Query Search & Genre Filtering | Back-end Developer | 5 | 2026-07-11 | 2026-07-20 | ✅ Done |
+| **Sprint 3** | MS-14 | Premium Typography Reader Layout | Front-end Developer | 3 | 2026-07-11 | 2026-07-14 | ✅ Done |
+| **Sprint 4** | MS-15 | Interactive Article Comments Engine | Back-end Developer | 3 | 2026-07-20 | 2026-07-20 | ✅ Done |
+| **Sprint 4** | MS-16 | Star Metric Article Rating System | Back-end Developer | 2 | 2026-07-20 | 2026-07-20 | ✅ Done |
 
 **Total Story Points: 47** across **4 Sprints** and **13 User Stories**.
 
@@ -266,10 +266,10 @@ MindScribe is managed end-to-end using an **Agile Scrum** framework backed by a 
 
 ### Test Cycles
 
-| Cycle ID | Cycle Name | Sprint | Status | Planned | Owner | Test Cases |
+| Cycle ID | Cycle Name | Sprint | Status | Executed On | Owner | Test Cases |
 |---|---|---|---|---|---|---|
-| TC-CYC-1 | Sprint 1 – Authentication & Profiles | Sprint 1 | ✅ PASSED | 20/Jul/2026 | Abir Hasan Arko | TC-001, TC-002, TC-003 |
-| TC-CYC-2 | Sprint 2 – Content Authoring | Sprint 2 | ✅ PASSED | 20/Jul/2026 | Abir Hasan Arko | TC-004, TC-005 |
+| TC-CYC-1 | Sprint 1 – Authentication & Profiles | Sprint 1 | ✅ PASSED | 04/Jul/2026 | Abir Hasan Arko | TC-001, TC-002, TC-003 |
+| TC-CYC-2 | Sprint 2 – Content Authoring | Sprint 2 | ✅ PASSED | 10/Jul/2026 | Abir Hasan Arko | TC-004, TC-005 |
 | TC-CYC-3 | Sprint 3 – Content Discovery | Sprint 3 | ✅ PASSED | 20/Jul/2026 | Abir Hasan Arko | TC-006, TC-007 |
 | TC-CYC-4 | Sprint 4 – Interactive Engine | Sprint 4 | ✅ PASSED | 20/Jul/2026 | Abir Hasan Arko | TC-008 |
 
